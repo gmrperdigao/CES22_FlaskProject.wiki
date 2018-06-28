@@ -1,0 +1,5 @@
+## Welcome to the CES22_FlaskProject wiki!
+
+Este projeto foi construído como projeto para a disciplina CES-22 de aplicação web com banco de dados utilizando Flask. A função principal do site é calcular o menor caminho que percorre até 5 localidades que se deseja visitar retornando ao ponto de partida.
+
+As distâncias entre os locais de input são calculadas com o API Matriz de Distâncias do Google Maps, considerando um caminho feito a pé, de bike ou de carro. A partir dessas distâncias cria-se a árvore de custo mínimo com o algoritmo de Prim. O ciclo a ser percorrido é encontrado a partir da leitura em pré-ordem da árvore de custo mínimo, o que garante que a solução encontrada será sempre menor que o dobro da solução ótima (que é um problema que não se conhece solução de tempo polinomial em n)
